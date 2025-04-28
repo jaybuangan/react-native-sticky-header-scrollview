@@ -1,6 +1,6 @@
 {
   "name": "react-native-sticky-header-scrollview",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A React Native Expo compatible sticky header scrollview with customizable header, sticky section, body, and pull-to-refresh. Built with Reanimated.",
   "main": "dist/index.js",
   "repository": {
