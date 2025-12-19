@@ -27,7 +27,8 @@
     "react-native-reanimated": "*"
   },
   "devDependencies": {
-    "typescript": "^4.9.0"
+    "@types/react": "^19.2.4",
+    "typescript": "^5.9.3"
   },
   "license": "MIT"
 } 
